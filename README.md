@@ -25,11 +25,11 @@ Progetto sviluppato per il corso di **Basi di Dati** (A.A. 2024–2025) presso l
 Il database è composto da **13 tabelle** relazionali, progettate partendo dallo schema concettuale ER, ristrutturato per risolvere le gerarchie di specializzazione tramite associazioni e tradotto in schema logico e fisico.
 
 ### Schema Concettuale Ristrutturato (ER)
-<!-- Esporta lo schema ER dal PDF in formato PNG/SVG e salvalo in docs/img/schema_er.png -->
+
 ![Schema ER Ristrutturato](docs/img/schema_ER.jpg)
 
 ### Schema UML
-<!-- Esporta lo schema UML dal PDF in formato PNG/SVG e salvalo in docs/img/schema_uml.png -->
+
 ![Schema UML](docs/img/schema_UML.jpg)
 
 > 📄 La documentazione tecnica completa (analisi delle chiavi, dizionari delle classi, associazioni e vincoli) è disponibile in [`docs/documentazioneHackathon.pdf`](docs/documentazioneHackathon.pdf).
